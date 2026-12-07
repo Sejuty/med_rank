@@ -12,7 +12,16 @@ Each is tried with two threshold rules (one global cut-off, or one per view), gi
 2. ranks the rest on false alarms, calibration, worst-group sensitivity and speed;
 3. checks how sure that choice is.
 
-The research plan is in `PLAN.md`, and the parked follow-up idea is in `FUTURE_PLAN.md`.
+**Status: the full run is finished.** Results and the write-up are in `REPORT.md`. The research plan is in `PLAN.md`, and the parked follow-up idea is in `FUTURE_PLAN.md`.
+
+## Main result (short)
+
+- **Winner: ResNet-18 from scratch with one global threshold.** It is nearly as accurate as ResNet-50 (test AUROC 0.808 vs 0.816), best calibrated, and about 3× faster. The best-AUROC model (ResNet-50) is not the best choice.
+- SMAA: ResNet-18 comes first in about 86% of runs. With a stricter hard rule (worst-group sensitivity ≥ 0.90) ResNet-50 wins instead.
+- Correcting for PA/AP view mix changes almost nothing. The worst group is women under 40.
+- Test AUROC is about 0.08 lower than validation for every CNN. The official NIH test set is harder, and view mix explains only a small part of that.
+
+See `REPORT.md` for the tables, the sensitivity checks and the limits.
 
 ## Setup (once)
 
@@ -28,12 +37,18 @@ pytest -q                      # 28 unit tests, about 1 second
 | Step | Command | Time on a MacBook Air M4 |
 |---|---|---|
 | Data | `scripts/01_data.sh` | download speed (~45 GB in, ~7.3 GB kept) |
-| Train | `scripts/02_train_all.sh` | many hours. Run overnight; it is safe to stop and re-run. |
-| Analyse | `scripts/03_analyse.sh` | minutes |
+| Train | `scripts/02_train_all.sh` | about 31 h of training in our run (linear probe 0.3 h, ResNet-18 about 13 h, ResNet-50 about 17 h), over 2–3 days. It is safe to stop and re-run. |
+| Analyse | `scripts/03_analyse.sh` | about 1.5 minutes |
 
 Add `--quick` to any step for a smoke test. It uses image part 1 only, about 2% of patients and 1 epoch, and writes to `outputs/quick/` so it never touches real results.
 
 **Before the long training runs,** check the speed test written to `outputs/full/results/benchmark_*.json` (`est_minutes_per_epoch`). If ResNet-50 is too slow, lower `max_epochs` in `configs/default.yaml` or train fewer seeds.
+
+**Tips from the real run:**
+- Keep the Mac plugged in and awake. The script holds it awake with `caffeinate`, but the run slows down a lot if the Mac sleeps (seed 2 of ResNet-18 lost about 5 hours this way).
+- Real epochs took about 13 min (ResNet-18) and 37–49 min (ResNet-50), slower when the laptop got hot.
+- Run it detached so it survives a closed terminal: `nohup scripts/02_train_all.sh > outputs/full/logs/train_all.out 2>&1 &`
+- Follow progress with `tail -f outputs/full/logs/train_all.out` or the per-epoch files `outputs/full/logs/train_*.jsonl`.
 
 ## What each step writes (`outputs/full/`)
 
@@ -43,6 +58,7 @@ Add `--quick` to any step for a smoke test. It uses image part 1 only, about 2% 
   - `selection.json` (RQ1 + the RQ3 link), `smaa.json` (RQ2), `sensitivity.json`, `clusters.json`;
   - `numbers.txt` (every number for the write-up).
 - `figures/`: reliability diagrams, RQ3 group plot, decision matrix, SMAA.
+- `outputs/` is not in git. `REPORT.md` holds the numbers.
 
 ## Design rules
 
