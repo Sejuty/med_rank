@@ -1,0 +1,276 @@
+{
+ "model": "resnet50_ft",
+ "seed": 1,
+ "lr": 0.0003,
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.24946255199639356,
+   "val_auroc": 0.874753819926306,
+   "train_seconds": 2174.3460252285004,
+   "images": 68772,
+   "lr": 0.0003,
+   "best": true
+  },
+  {
+   "epoch": 1,
+   "loss": 0.23115098125223352,
+   "val_auroc": 0.8893601137555941,
+   "train_seconds": 2198.778396129608,
+   "images": 68772,
+   "lr": 0.0002967221401100708,
+   "best": true
+  },
+  {
+   "epoch": 2,
+   "loss": 0.2264989275711269,
+   "val_auroc": 0.8896265561309866,
+   "train_seconds": 2215.1471569538116,
+   "images": 68772,
+   "lr": 0.0002870318186463901,
+   "best": true
+  },
+  {
+   "epoch": 3,
+   "loss": 0.2222222475171304,
+   "val_auroc": 0.8922016603508934,
+   "train_seconds": 2231.1783249378204,
+   "images": 68772,
+   "lr": 0.0002713525491562421,
+   "best": true
+  },
+  {
+   "epoch": 4,
+   "loss": 0.21833708798782034,
+   "val_auroc": 0.8892012545535044,
+   "train_seconds": 2236.4849190711975,
+   "images": 68772,
+   "lr": 0.00025036959095382875,
+   "best": false
+  },
+  {
+   "epoch": 5,
+   "loss": 0.21395721769330112,
+   "val_auroc": 0.8965271793277106,
+   "train_seconds": 2239.71901011467,
+   "images": 68772,
+   "lr": 0.00022500000000000002,
+   "best": true
+  },
+  {
+   "epoch": 6,
+   "loss": 0.2096339928530443,
+   "val_auroc": 0.8912050859204295,
+   "train_seconds": 2299.4361610412598,
+   "images": 68772,
+   "lr": 0.00019635254915624213,
+   "best": false
+  },
+  {
+   "epoch": 7,
+   "loss": 0.2035963282930333,
+   "val_auroc": 0.8914912392423718,
+   "train_seconds": 2658.99063205719,
+   "images": 68772,
+   "lr": 0.00016567926949014806,
+   "best": false
+  },
+  {
+   "epoch": 8,
+   "loss": 0.19680949164325776,
+   "val_auroc": 0.8968242219138309,
+   "train_seconds": 2917.5964691638947,
+   "images": 68772,
+   "lr": 0.00013432073050985205,
+   "best": true
+  },
+  {
+   "epoch": 9,
+   "loss": 0.18865485019097394,
+   "val_auroc": 0.8928656297881747,
+   "train_seconds": 2916.0801379680634,
+   "images": 68772,
+   "lr": 0.00010364745084375793,
+   "best": false
+  },
+  {
+   "epoch": 10,
+   "loss": 0.18035993697283703,
+   "val_auroc": 0.8904885999052772,
+   "train_seconds": 2928.78439617157,
+   "images": 68772,
+   "lr": 7.500000000000006e-05,
+   "best": false
+  },
+  {
+   "epoch": 11,
+   "loss": 0.16980910354770512,
+   "val_auroc": 0.8851565821053277,
+   "train_seconds": 2941.7709188461304,
+   "images": 68772,
+   "lr": 4.963040904617133e-05,
+   "best": false
+  }
+ ],
+ "train_seconds_total": 29958.312547683716,
+ "wall_seconds_this_call": 31314.57406592369,
+ "git": "3cdcf36",
+ "quick": false,
+ "config": {
+  "paths": {
+   "raw": "data/raw",
+   "processed": "data/processed",
+   "outputs": "outputs"
+  },
+  "data": {
+   "image_size": 256,
+   "crop": 224,
+   "finding": "Effusion",
+   "label_csv_url": "https://nihcc.app.box.com/index.php?rm=box_download_shared_file&vanity_name=ChestXray-NIHCC&file_id=f_219760887468",
+   "train_val_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/train_val_list.txt",
+   "test_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/test_list.txt",
+   "n_images": 112120,
+   "max_valid_age": 100,
+   "age_bins": [
+    0,
+    40,
+    60,
+    80,
+    1000
+   ],
+   "age_labels": [
+    "<40",
+    "40-59",
+    "60-79",
+    ">=80"
+   ],
+   "split_fractions": {
+    "train": 0.8,
+    "val": 0.1,
+    "calib": 0.1
+   },
+   "split_seed": 0,
+   "min_positives_per_group": 50,
+   "quick_fraction": 0.02
+  },
+  "train": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "num_workers": 4,
+   "amp": false,
+   "tune": {
+    "subset": 0.2,
+    "epochs": 3,
+    "seed": 0
+   },
+   "models": {
+    "resnet18_scratch": {
+     "lrs": [
+      0.0003,
+      0.001,
+      0.003
+     ],
+     "batch_size": 64,
+     "max_epochs": 30,
+     "patience": 5,
+     "weight_decay": 0.0001
+    },
+    "resnet50_ft": {
+     "lrs": [
+      3e-05,
+      0.0001,
+      0.0003
+     ],
+     "head_lr_mult": 10,
+     "batch_size": 32,
+     "max_epochs": 15,
+     "patience": 3,
+     "weight_decay": 0.0001
+    }
+   },
+   "linear_probe": {
+    "backbone": "resnet50",
+    "Cs": [
+     0.001,
+     0.01,
+     0.1,
+     1.0,
+     10.0
+    ],
+    "max_iter": 3000,
+    "batch_size": 64
+   }
+  },
+  "analysis": {
+   "target_sensitivity": 0.9,
+   "threshold_rules": [
+    "global",
+    "per_view"
+   ],
+   "bootstrap_B": 1000,
+   "bootstrap_seed": 0,
+   "ece_equal_width_bins": 15
+  },
+  "mcdm": {
+   "criteria": [
+    "fpr",
+    "ece_sweep",
+    "worst_group_sens",
+    "ms_per_image"
+   ],
+   "directions": [
+    "cost",
+    "cost",
+    "benefit",
+    "cost"
+   ],
+   "bounds": {
+    "fpr": [
+     0.0,
+     0.6
+    ],
+    "ece_sweep": [
+     0.0,
+     0.1
+    ],
+    "worst_group_sens": [
+     0.6,
+     1.0
+    ],
+    "ms_per_image": [
+     0.0,
+     null
+    ]
+   },
+   "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "hard_rule": {
+    "worst_group_sens": 0.85
+   },
+   "smaa": {
+    "n": 10000,
+    "seed": 0
+   },
+   "sensitivity": {
+    "hard_rule": [
+     0.8,
+     0.85,
+     0.9
+    ],
+    "target_sensitivity": [
+     0.85,
+     0.9,
+     0.95
+    ]
+   }
+  },
+  "_quick": false
+ }
+}

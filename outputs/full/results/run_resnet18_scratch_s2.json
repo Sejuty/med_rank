@@ -1,0 +1,285 @@
+{
+ "model": "resnet18_scratch",
+ "seed": 2,
+ "lr": 0.0003,
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.2826962153050993,
+   "val_auroc": 0.8335660741252888,
+   "train_seconds": 4191.007555007935,
+   "images": 68772,
+   "lr": 0.0003,
+   "best": true
+  },
+  {
+   "epoch": 1,
+   "loss": 0.25227542605060616,
+   "val_auroc": 0.8512376269012794,
+   "train_seconds": 1114.0511050224304,
+   "images": 68772,
+   "lr": 0.00029917828430524096,
+   "best": true
+  },
+  {
+   "epoch": 2,
+   "loss": 0.2416621386512567,
+   "val_auroc": 0.8689464650691704,
+   "train_seconds": 730.8628380298615,
+   "images": 68772,
+   "lr": 0.0002967221401100708,
+   "best": true
+  },
+  {
+   "epoch": 3,
+   "loss": 0.23556772941161302,
+   "val_auroc": 0.8752134433617668,
+   "train_seconds": 7305.260166168213,
+   "images": 68772,
+   "lr": 0.00029265847744427303,
+   "best": true
+  },
+  {
+   "epoch": 4,
+   "loss": 0.231738487421818,
+   "val_auroc": 0.8792710037365339,
+   "train_seconds": 6378.910485029221,
+   "images": 68772,
+   "lr": 0.0002870318186463901,
+   "best": true
+  },
+  {
+   "epoch": 5,
+   "loss": 0.22766390745326265,
+   "val_auroc": 0.8837594481596592,
+   "train_seconds": 755.8912510871887,
+   "images": 68772,
+   "lr": 0.0002799038105676658,
+   "best": true
+  },
+  {
+   "epoch": 6,
+   "loss": 0.2245689879827479,
+   "val_auroc": 0.8782033044919456,
+   "train_seconds": 828.8375768661499,
+   "images": 68772,
+   "lr": 0.0002713525491562421,
+   "best": false
+  },
+  {
+   "epoch": 7,
+   "loss": 0.22253521515483016,
+   "val_auroc": 0.889010554591603,
+   "train_seconds": 819.3547420501709,
+   "images": 68772,
+   "lr": 0.00026147172382160914,
+   "best": true
+  },
+  {
+   "epoch": 8,
+   "loss": 0.22005934271399613,
+   "val_auroc": 0.8866927953871422,
+   "train_seconds": 818.6118540763855,
+   "images": 68772,
+   "lr": 0.00025036959095382875,
+   "best": false
+  },
+  {
+   "epoch": 9,
+   "loss": 0.21760354995145118,
+   "val_auroc": 0.887157587777118,
+   "train_seconds": 819.6790442466736,
+   "images": 68772,
+   "lr": 0.000238167787843871,
+   "best": false
+  },
+  {
+   "epoch": 10,
+   "loss": 0.2152325798376189,
+   "val_auroc": 0.8884037882509527,
+   "train_seconds": 789.8034403324127,
+   "images": 68772,
+   "lr": 0.00022500000000000002,
+   "best": false
+  },
+  {
+   "epoch": 11,
+   "loss": 0.21324385876469898,
+   "val_auroc": 0.8842706922208752,
+   "train_seconds": 784.0778238773346,
+   "images": 68772,
+   "lr": 0.0002110104964613701,
+   "best": false
+  },
+  {
+   "epoch": 12,
+   "loss": 0.20933273305154101,
+   "val_auroc": 0.8792151790277734,
+   "train_seconds": 786.5004560947418,
+   "images": 68772,
+   "lr": 0.00019635254915624216,
+   "best": false
+  }
+ ],
+ "train_seconds_total": 26122.848337888718,
+ "wall_seconds_this_call": 26589.79128599167,
+ "git": "no-git",
+ "quick": false,
+ "config": {
+  "paths": {
+   "raw": "data/raw",
+   "processed": "data/processed",
+   "outputs": "outputs"
+  },
+  "data": {
+   "image_size": 256,
+   "crop": 224,
+   "finding": "Effusion",
+   "label_csv_url": "https://nihcc.app.box.com/index.php?rm=box_download_shared_file&vanity_name=ChestXray-NIHCC&file_id=f_219760887468",
+   "train_val_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/train_val_list.txt",
+   "test_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/test_list.txt",
+   "n_images": 112120,
+   "max_valid_age": 100,
+   "age_bins": [
+    0,
+    40,
+    60,
+    80,
+    1000
+   ],
+   "age_labels": [
+    "<40",
+    "40-59",
+    "60-79",
+    ">=80"
+   ],
+   "split_fractions": {
+    "train": 0.8,
+    "val": 0.1,
+    "calib": 0.1
+   },
+   "split_seed": 0,
+   "min_positives_per_group": 50,
+   "quick_fraction": 0.02
+  },
+  "train": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "num_workers": 4,
+   "amp": false,
+   "tune": {
+    "subset": 0.2,
+    "epochs": 3,
+    "seed": 0
+   },
+   "models": {
+    "resnet18_scratch": {
+     "lrs": [
+      0.0003,
+      0.001,
+      0.003
+     ],
+     "batch_size": 64,
+     "max_epochs": 30,
+     "patience": 5,
+     "weight_decay": 0.0001
+    },
+    "resnet50_ft": {
+     "lrs": [
+      3e-05,
+      0.0001,
+      0.0003
+     ],
+     "head_lr_mult": 10,
+     "batch_size": 32,
+     "max_epochs": 15,
+     "patience": 3,
+     "weight_decay": 0.0001
+    }
+   },
+   "linear_probe": {
+    "backbone": "resnet50",
+    "Cs": [
+     0.001,
+     0.01,
+     0.1,
+     1.0,
+     10.0
+    ],
+    "max_iter": 3000,
+    "batch_size": 64
+   }
+  },
+  "analysis": {
+   "target_sensitivity": 0.9,
+   "threshold_rules": [
+    "global",
+    "per_view"
+   ],
+   "bootstrap_B": 1000,
+   "bootstrap_seed": 0,
+   "ece_equal_width_bins": 15
+  },
+  "mcdm": {
+   "criteria": [
+    "fpr",
+    "ece_sweep",
+    "worst_group_sens",
+    "ms_per_image"
+   ],
+   "directions": [
+    "cost",
+    "cost",
+    "benefit",
+    "cost"
+   ],
+   "bounds": {
+    "fpr": [
+     0.0,
+     0.6
+    ],
+    "ece_sweep": [
+     0.0,
+     0.1
+    ],
+    "worst_group_sens": [
+     0.6,
+     1.0
+    ],
+    "ms_per_image": [
+     0.0,
+     null
+    ]
+   },
+   "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "hard_rule": {
+    "worst_group_sens": 0.85
+   },
+   "smaa": {
+    "n": 10000,
+    "seed": 0
+   },
+   "sensitivity": {
+    "hard_rule": [
+     0.8,
+     0.85,
+     0.9
+    ],
+    "target_sensitivity": [
+     0.85,
+     0.9,
+     0.95
+    ]
+   }
+  },
+  "_quick": false
+ }
+}

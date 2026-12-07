@@ -1,0 +1,113 @@
+{
+ "hard_rule": {
+  "0.8": {
+   "feasible": [
+    "linear_probe|global",
+    "linear_probe|per_view",
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view"
+   ],
+   "winner": "resnet18_scratch|global"
+  },
+  "0.85": {
+   "feasible": [
+    "linear_probe|global",
+    "linear_probe|per_view",
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view"
+   ],
+   "winner": "resnet18_scratch|global"
+  },
+  "0.9": {
+   "feasible": [
+    "linear_probe|global",
+    "linear_probe|per_view",
+    "resnet50_ft|global"
+   ],
+   "winner": "resnet50_ft|global"
+  }
+ },
+ "target_sensitivity": {
+  "0.85": {
+   "feasible": [
+    "linear_probe|global",
+    "linear_probe|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view"
+   ],
+   "winner": "resnet50_ft|per_view"
+  },
+  "0.9": {
+   "feasible": [
+    "linear_probe|global",
+    "linear_probe|per_view",
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view"
+   ],
+   "winner": "resnet18_scratch|global"
+  },
+  "0.95": {
+   "feasible": [
+    "linear_probe|global",
+    "linear_probe|per_view",
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view"
+   ],
+   "winner": "resnet18_scratch|global"
+  }
+ },
+ "leave_one_criterion_out": {
+  "fpr": {
+   "winner": "resnet18_scratch|global",
+   "ranking": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "linear_probe|per_view",
+    "linear_probe|global",
+    "resnet50_ft|per_view"
+   ]
+  },
+  "ece_sweep": {
+   "winner": "resnet18_scratch|global",
+   "ranking": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ]
+  },
+  "worst_group_sens": {
+   "winner": "resnet18_scratch|per_view",
+   "ranking": [
+    "resnet18_scratch|per_view",
+    "resnet18_scratch|global",
+    "resnet50_ft|per_view",
+    "resnet50_ft|global",
+    "linear_probe|global",
+    "linear_probe|per_view"
+   ]
+  },
+  "ms_per_image": {
+   "winner": "resnet18_scratch|global",
+   "ranking": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ]
+  }
+ }
+}

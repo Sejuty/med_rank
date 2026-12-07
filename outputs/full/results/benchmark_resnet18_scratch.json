@@ -1,0 +1,11 @@
+{
+ "model": "resnet18_scratch",
+ "device": "mps",
+ "amp": false,
+ "batch_size": 64,
+ "images_timed": 12800,
+ "seconds": 202.8424892425537,
+ "ms_per_train_image": 15.84706947207451,
+ "params": 11170753,
+ "est_minutes_per_epoch": 18.163911028891803
+}

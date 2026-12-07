@@ -1,7 +1,16 @@
 /.venv/
 /data/
-/outputs/
+# outputs: keep the small result files, ignore weights, features and resume copies
+/outputs/*
+!/outputs/full/
+/outputs/full/*
+!/outputs/full/results/
+!/outputs/full/figures/
+!/outputs/full/preds/
+!/outputs/full/logs/
 __pycache__/
 *.egg-info/
 .pytest_cache/
 .DS_Store
+/outputs/full/logs/*.pid
+/outputs/full/logs/*.out

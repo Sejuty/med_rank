@@ -1,0 +1,11 @@
+{
+ "model": "resnet50_ft",
+ "device": "mps",
+ "amp": false,
+ "batch_size": 32,
+ "images_timed": 6400,
+ "seconds": 192.04098296165466,
+ "ms_per_train_image": 30.00640358775854,
+ "params": 23510081,
+ "est_minutes_per_epoch": 34.39333979228884
+}

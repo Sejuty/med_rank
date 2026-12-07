@@ -1,0 +1,9 @@
+{"model": "resnet18_scratch", "seed": 0, "epoch": 0, "loss": 0.3062698751882419, "val_auroc": 0.7821830824391731, "train_seconds": 237.62636280059814, "images": 13643, "lr": 0.0003, "best": true}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 1, "loss": 0.27917920798008666, "val_auroc": 0.8084679053411425, "train_seconds": 248.25281405448914, "images": 13643, "lr": 0.000225, "best": true}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 2, "loss": 0.25958996081923685, "val_auroc": 0.8236941291152459, "train_seconds": 217.97874999046326, "images": 13643, "lr": 7.500000000000003e-05, "best": true}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 0, "loss": 0.31430942085335734, "val_auroc": 0.7477304154516178, "train_seconds": 206.39129495620728, "images": 13643, "lr": 0.001, "best": true}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 1, "loss": 0.2962117011254111, "val_auroc": 0.764376309813074, "train_seconds": 214.46357893943787, "images": 13643, "lr": 0.00075, "best": true}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 2, "loss": 0.2847401921585544, "val_auroc": 0.7763786911159594, "train_seconds": 209.11385798454285, "images": 13643, "lr": 0.0002500000000000001, "best": true}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 0, "loss": 0.3239359405788169, "val_auroc": 0.7215469729775329, "train_seconds": 197.8226339817047, "images": 13643, "lr": 0.003, "best": true}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 1, "loss": 0.3079479133935126, "val_auroc": 0.6835444747873561, "train_seconds": 210.67733788490295, "images": 13643, "lr": 0.0022500000000000003, "best": false}
+{"model": "resnet18_scratch", "seed": 0, "epoch": 2, "loss": 0.29419998007287973, "val_auroc": 0.7588328473137702, "train_seconds": 210.62037301063538, "images": 13643, "lr": 0.0007500000000000004, "best": true}

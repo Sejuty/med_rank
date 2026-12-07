@@ -1,0 +1,581 @@
+{
+ "adjusted": {
+  "feasible": {
+   "linear_probe|global": true,
+   "linear_probe|per_view": true,
+   "resnet18_scratch|global": true,
+   "resnet18_scratch|per_view": true,
+   "resnet50_ft|global": true,
+   "resnet50_ft|per_view": true
+  },
+  "feasible_options": [
+   "linear_probe|global",
+   "linear_probe|per_view",
+   "resnet18_scratch|global",
+   "resnet18_scratch|per_view",
+   "resnet50_ft|global",
+   "resnet50_ft|per_view"
+  ],
+  "scores": {
+   "TOPSIS_bounds": {
+    "linear_probe|global": 0.42412178979156073,
+    "linear_probe|per_view": 0.4263481531010659,
+    "resnet18_scratch|global": 0.5542686547045806,
+    "resnet18_scratch|per_view": 0.553733095562265,
+    "resnet50_ft|global": 0.4364821269904667,
+    "resnet50_ft|per_view": 0.43218456415918954
+   },
+   "TOPSIS_vector": {
+    "linear_probe|global": 0.03442192134359661,
+    "linear_probe|per_view": 0.03610101276517845,
+    "resnet18_scratch|global": 0.9485547421521627,
+    "resnet18_scratch|per_view": 0.9531769890448772,
+    "resnet50_ft|global": 0.18849004725488294,
+    "resnet50_ft|per_view": 0.2097666123372462
+   },
+   "VIKOR": {
+    "linear_probe|global": -1.0,
+    "linear_probe|per_view": -0.9891291629219852,
+    "resnet18_scratch|global": -0.0,
+    "resnet18_scratch|per_view": -0.5556742198870195,
+    "resnet50_ft|global": -0.7693155826058062,
+    "resnet50_ft|per_view": -0.8340764745047161
+   },
+   "PROMETHEE_II": {
+    "linear_probe|global": -0.32239927844828936,
+    "linear_probe|per_view": -0.30684340535726085,
+    "resnet18_scratch|global": 0.3930871638280192,
+    "resnet18_scratch|per_view": 0.31341886480107417,
+    "resnet50_ft|global": 0.00770386773162004,
+    "resnet50_ft|per_view": -0.08496721255516322
+   },
+   "Borda": {
+    "linear_probe|global": 1.5,
+    "linear_probe|per_view": 2.0,
+    "resnet18_scratch|global": 2.75,
+    "resnet18_scratch|per_view": 3.5,
+    "resnet50_ft|global": 2.5,
+    "resnet50_ft|per_view": 2.75
+   }
+  },
+  "rankings": {
+   "TOPSIS_bounds": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "TOPSIS_vector": [
+    "resnet18_scratch|per_view",
+    "resnet18_scratch|global",
+    "resnet50_ft|per_view",
+    "resnet50_ft|global",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "VIKOR": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "PROMETHEE_II": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "Borda": [
+    "resnet18_scratch|per_view",
+    "resnet18_scratch|global",
+    "resnet50_ft|per_view",
+    "resnet50_ft|global",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ]
+  },
+  "kendall_tau_vs_main": {
+   "TOPSIS_bounds": 0.9999999999999999,
+   "TOPSIS_vector": 0.7333333333333333,
+   "VIKOR": 0.9999999999999999,
+   "PROMETHEE_II": 0.9999999999999999,
+   "Borda": 0.6900655593423543
+  },
+  "winner": "resnet18_scratch|global",
+  "pareto_front": [
+   "linear_probe|global",
+   "linear_probe|per_view",
+   "resnet18_scratch|global",
+   "resnet18_scratch|per_view",
+   "resnet50_ft|global",
+   "resnet50_ft|per_view"
+  ],
+  "fuzzy_TOPSIS": {
+   "closeness": {
+    "linear_probe|global": 0.033407868062302545,
+    "linear_probe|per_view": 0.02971889949479264,
+    "resnet18_scratch|global": 0.9462443143442375,
+    "resnet18_scratch|per_view": 0.9515346474425045,
+    "resnet50_ft|global": 0.16994680844599772,
+    "resnet50_ft|per_view": 0.183553573955555
+   },
+   "ranking": [
+    "resnet18_scratch|per_view",
+    "resnet18_scratch|global",
+    "resnet50_ft|per_view",
+    "resnet50_ft|global",
+    "linear_probe|global",
+    "linear_probe|per_view"
+   ]
+  },
+  "matrix": {
+   "linear_probe|global": {
+    "fpr": 0.699923583914414,
+    "ece_sweep": 0.03685350171122618,
+    "worst_group_sens": 0.9071882785722077,
+    "ms_per_image": 6.472326171206078
+   },
+   "linear_probe|per_view": {
+    "fpr": 0.708186073168402,
+    "ece_sweep": 0.03685350171122618,
+    "worst_group_sens": 0.9113538678631324,
+    "ms_per_image": 6.472326171206078
+   },
+   "resnet18_scratch|global": {
+    "fpr": 0.5792816887954914,
+    "ece_sweep": 0.019582136397672232,
+    "worst_group_sens": 0.8922868844087316,
+    "ms_per_image": 2.07187434170919
+   },
+   "resnet18_scratch|per_view": {
+    "fpr": 0.5642691119814054,
+    "ece_sweep": 0.019582136397672232,
+    "worst_group_sens": 0.877876493035346,
+    "ms_per_image": 2.07187434170919
+   },
+   "resnet50_ft|global": {
+    "fpr": 0.5725316012353934,
+    "ece_sweep": 0.0362762589348872,
+    "worst_group_sens": 0.9178055138912499,
+    "ms_per_image": 6.507809905087925
+   },
+   "resnet50_ft|per_view": {
+    "fpr": 0.550721176807718,
+    "ece_sweep": 0.0362762589348872,
+    "worst_group_sens": 0.8999407366164044,
+    "ms_per_image": 6.507809905087925
+   }
+  },
+  "bounds": {
+   "fpr": [
+    0.0,
+    0.6
+   ],
+   "ece_sweep": [
+    0.0,
+    0.1
+   ],
+   "worst_group_sens": [
+    0.6,
+    1.0
+   ],
+   "ms_per_image": [
+    0.0,
+    7.8093718861055095
+   ]
+  },
+  "out_of_bounds": {
+   "fpr": [
+    "linear_probe|global",
+    "linear_probe|per_view"
+   ],
+   "ece_sweep": [],
+   "worst_group_sens": [],
+   "ms_per_image": []
+  }
+ },
+ "raw": {
+  "feasible": {
+   "linear_probe|global": true,
+   "linear_probe|per_view": true,
+   "resnet18_scratch|global": true,
+   "resnet18_scratch|per_view": true,
+   "resnet50_ft|global": true,
+   "resnet50_ft|per_view": true
+  },
+  "feasible_options": [
+   "linear_probe|global",
+   "linear_probe|per_view",
+   "resnet18_scratch|global",
+   "resnet18_scratch|per_view",
+   "resnet50_ft|global",
+   "resnet50_ft|per_view"
+  ],
+  "scores": {
+   "TOPSIS_bounds": {
+    "linear_probe|global": 0.42400834483796535,
+    "linear_probe|per_view": 0.4262688809367296,
+    "resnet18_scratch|global": 0.5542236710952153,
+    "resnet18_scratch|per_view": 0.5538219838254763,
+    "resnet50_ft|global": 0.4363456866684373,
+    "resnet50_ft|per_view": 0.43217842874415424
+   },
+   "TOPSIS_vector": {
+    "linear_probe|global": 0.034033221475700856,
+    "linear_probe|per_view": 0.03574593144753062,
+    "resnet18_scratch|global": 0.9486302159454647,
+    "resnet18_scratch|per_view": 0.9535897775216278,
+    "resnet50_ft|global": 0.18842221412815985,
+    "resnet50_ft|per_view": 0.20975297085829797
+   },
+   "VIKOR": {
+    "linear_probe|global": -1.0,
+    "linear_probe|per_view": -0.9885297044773691,
+    "resnet18_scratch|global": -0.0,
+    "resnet18_scratch|per_view": -0.5549280263631099,
+    "resnet50_ft|global": -0.7687310142651014,
+    "resnet50_ft|per_view": -0.8333342852796413
+   },
+   "PROMETHEE_II": {
+    "linear_probe|global": -0.3227924352693047,
+    "linear_probe|per_view": -0.3063911613839541,
+    "resnet18_scratch|global": 0.39215313230525994,
+    "resnet18_scratch|per_view": 0.3136120343374114,
+    "resnet50_ft|global": 0.007897037267957296,
+    "resnet50_ft|per_view": -0.08447860725736991
+   },
+   "Borda": {
+    "linear_probe|global": 1.5,
+    "linear_probe|per_view": 2.0,
+    "resnet18_scratch|global": 2.75,
+    "resnet18_scratch|per_view": 3.5,
+    "resnet50_ft|global": 2.5,
+    "resnet50_ft|per_view": 2.75
+   }
+  },
+  "rankings": {
+   "TOPSIS_bounds": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "TOPSIS_vector": [
+    "resnet18_scratch|per_view",
+    "resnet18_scratch|global",
+    "resnet50_ft|per_view",
+    "resnet50_ft|global",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "VIKOR": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "PROMETHEE_II": [
+    "resnet18_scratch|global",
+    "resnet18_scratch|per_view",
+    "resnet50_ft|global",
+    "resnet50_ft|per_view",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ],
+   "Borda": [
+    "resnet18_scratch|per_view",
+    "resnet18_scratch|global",
+    "resnet50_ft|per_view",
+    "resnet50_ft|global",
+    "linear_probe|per_view",
+    "linear_probe|global"
+   ]
+  },
+  "kendall_tau_vs_main": {
+   "TOPSIS_bounds": 0.9999999999999999,
+   "TOPSIS_vector": 0.7333333333333333,
+   "VIKOR": 0.9999999999999999,
+   "PROMETHEE_II": 0.9999999999999999,
+   "Borda": 0.6900655593423543
+  },
+  "winner": "resnet18_scratch|global",
+  "pareto_front": [
+   "linear_probe|global",
+   "linear_probe|per_view",
+   "resnet18_scratch|global",
+   "resnet18_scratch|per_view",
+   "resnet50_ft|global",
+   "resnet50_ft|per_view"
+  ],
+  "fuzzy_TOPSIS": {
+   "closeness": {
+    "linear_probe|global": 0.03222516931252673,
+    "linear_probe|per_view": 0.028463670117143295,
+    "resnet18_scratch|global": 0.9464939436406242,
+    "resnet18_scratch|per_view": 0.9528346047400346,
+    "resnet50_ft|global": 0.16882356794397121,
+    "resnet50_ft|per_view": 0.183083567670618
+   },
+   "ranking": [
+    "resnet18_scratch|per_view",
+    "resnet18_scratch|global",
+    "resnet50_ft|per_view",
+    "resnet50_ft|global",
+    "linear_probe|global",
+    "linear_probe|per_view"
+   ]
+  },
+  "matrix": {
+   "linear_probe|global": {
+    "fpr": 0.699923583914414,
+    "ece_sweep": 0.03685350171122618,
+    "worst_group_sens": 0.9069767441860465,
+    "ms_per_image": 6.472326171206078
+   },
+   "linear_probe|per_view": {
+    "fpr": 0.708186073168402,
+    "ece_sweep": 0.03685350171122618,
+    "worst_group_sens": 0.9112050739957717,
+    "ms_per_image": 6.472326171206078
+   },
+   "resnet18_scratch|global": {
+    "fpr": 0.5792816887954914,
+    "ece_sweep": 0.019582136397672232,
+    "worst_group_sens": 0.8921775898520083,
+    "ms_per_image": 2.07187434170919
+   },
+   "resnet18_scratch|per_view": {
+    "fpr": 0.5642691119814054,
+    "ece_sweep": 0.019582136397672232,
+    "worst_group_sens": 0.8780831571529246,
+    "ms_per_image": 2.07187434170919
+   },
+   "resnet50_ft|global": {
+    "fpr": 0.5725316012353934,
+    "ece_sweep": 0.0362762589348872,
+    "worst_group_sens": 0.9175475687103595,
+    "ms_per_image": 6.507809905087925
+   },
+   "resnet50_ft|per_view": {
+    "fpr": 0.550721176807718,
+    "ece_sweep": 0.0362762589348872,
+    "worst_group_sens": 0.8999295278365045,
+    "ms_per_image": 6.507809905087925
+   }
+  },
+  "bounds": {
+   "fpr": [
+    0.0,
+    0.6
+   ],
+   "ece_sweep": [
+    0.0,
+    0.1
+   ],
+   "worst_group_sens": [
+    0.6,
+    1.0
+   ],
+   "ms_per_image": [
+    0.0,
+    7.8093718861055095
+   ]
+  },
+  "out_of_bounds": {
+   "fpr": [
+    "linear_probe|global",
+    "linear_probe|per_view"
+   ],
+   "ece_sweep": [],
+   "worst_group_sens": [],
+   "ms_per_image": []
+  }
+ },
+ "best_auroc": {
+  "option": "resnet50_ft|global",
+  "auroc": {
+   "resnet50_ft|global": 0.8156934392013837,
+   "resnet18_scratch|global": 0.8076534884190517,
+   "linear_probe|global": 0.7310273290039362
+  }
+ },
+ "rq1_winner_differs_from_best_auroc": true,
+ "rq3_winner_changes_with_view_adjustment": false,
+ "hard_rule": {
+  "worst_group_sens": 0.85
+ },
+ "weights": {
+  "fpr": 0.25,
+  "ece_sweep": 0.25,
+  "worst_group_sens": 0.25,
+  "ms_per_image": 0.25
+ },
+ "git": "3cdcf36",
+ "quick": false,
+ "config": {
+  "paths": {
+   "raw": "data/raw",
+   "processed": "data/processed",
+   "outputs": "outputs"
+  },
+  "data": {
+   "image_size": 256,
+   "crop": 224,
+   "finding": "Effusion",
+   "label_csv_url": "https://nihcc.app.box.com/index.php?rm=box_download_shared_file&vanity_name=ChestXray-NIHCC&file_id=f_219760887468",
+   "train_val_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/train_val_list.txt",
+   "test_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/test_list.txt",
+   "n_images": 112120,
+   "max_valid_age": 100,
+   "age_bins": [
+    0,
+    40,
+    60,
+    80,
+    1000
+   ],
+   "age_labels": [
+    "<40",
+    "40-59",
+    "60-79",
+    ">=80"
+   ],
+   "split_fractions": {
+    "train": 0.8,
+    "val": 0.1,
+    "calib": 0.1
+   },
+   "split_seed": 0,
+   "min_positives_per_group": 50,
+   "quick_fraction": 0.02
+  },
+  "train": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "num_workers": 4,
+   "amp": false,
+   "tune": {
+    "subset": 0.2,
+    "epochs": 3,
+    "seed": 0
+   },
+   "models": {
+    "resnet18_scratch": {
+     "lrs": [
+      0.0003,
+      0.001,
+      0.003
+     ],
+     "batch_size": 64,
+     "max_epochs": 30,
+     "patience": 5,
+     "weight_decay": 0.0001
+    },
+    "resnet50_ft": {
+     "lrs": [
+      3e-05,
+      0.0001,
+      0.0003
+     ],
+     "head_lr_mult": 10,
+     "batch_size": 32,
+     "max_epochs": 15,
+     "patience": 3,
+     "weight_decay": 0.0001
+    }
+   },
+   "linear_probe": {
+    "backbone": "resnet50",
+    "Cs": [
+     0.001,
+     0.01,
+     0.1,
+     1.0,
+     10.0
+    ],
+    "max_iter": 3000,
+    "batch_size": 64
+   }
+  },
+  "analysis": {
+   "target_sensitivity": 0.9,
+   "threshold_rules": [
+    "global",
+    "per_view"
+   ],
+   "bootstrap_B": 1000,
+   "bootstrap_seed": 0,
+   "ece_equal_width_bins": 15
+  },
+  "mcdm": {
+   "criteria": [
+    "fpr",
+    "ece_sweep",
+    "worst_group_sens",
+    "ms_per_image"
+   ],
+   "directions": [
+    "cost",
+    "cost",
+    "benefit",
+    "cost"
+   ],
+   "bounds": {
+    "fpr": [
+     0.0,
+     0.6
+    ],
+    "ece_sweep": [
+     0.0,
+     0.1
+    ],
+    "worst_group_sens": [
+     0.6,
+     1.0
+    ],
+    "ms_per_image": [
+     0.0,
+     null
+    ]
+   },
+   "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "hard_rule": {
+    "worst_group_sens": 0.85
+   },
+   "smaa": {
+    "n": 10000,
+    "seed": 0
+   },
+   "sensitivity": {
+    "hard_rule": [
+     0.8,
+     0.85,
+     0.9
+    ],
+    "target_sensitivity": [
+     0.85,
+     0.9,
+     0.95
+    ]
+   }
+  }
+ }
+}

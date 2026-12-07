@@ -1,0 +1,47 @@
+== Data
+test images 25596, patients 2797, prevalence 0.182, bootstrap B=1000
+positives' view mix {'AP': 0.6230141691713181, 'PA': 0.3769858308286818}
+group merges: ["merged F ['60-79', '>=80'] (529 positives)", "merged M ['60-79', '>=80'] (686 positives)"]
+
+== Calibration (test)
+           model  seed  temperature  auroc  ece_sweep_raw  ece_sweep_cal  brier_cal  nll_cal
+    linear_probe     0       1.0097 0.7310         0.0382         0.0369     0.1365   0.4297
+resnet18_scratch     0       1.0550 0.8081         0.0273         0.0214     0.1202   0.3805
+resnet18_scratch     1       1.1208 0.8087         0.0371         0.0227     0.1201   0.3803
+resnet18_scratch     2       1.0033 0.8062         0.0151         0.0146     0.1202   0.3805
+     resnet50_ft     0       1.0116 0.8128         0.0303         0.0307     0.1203   0.3797
+     resnet50_ft     1       0.9247 0.8195         0.0423         0.0418     0.1215   0.3825
+     resnet50_ft     2       0.9562 0.8148         0.0366         0.0363     0.1210   0.3809
+
+== Criteria (mean over seeds, 95% CI)
+linear_probe|global: sens 0.945 [0.935, 0.953]; fpr 0.700 [0.683, 0.717]; ece_sweep 0.037 [0.030, 0.043]; worst_group_sens 0.907 [0.870, 0.927]; worst_group_sens_raw 0.907 [0.869, 0.927]; gap_sens 0.057 [0.038, 0.100]; gap_sens_raw 0.058 [0.039, 0.101]; auroc 0.731 [0.718, 0.744]
+linear_probe|per_view: sens 0.945 [0.936, 0.954]; fpr 0.708 [0.692, 0.724]; ece_sweep 0.037 [0.030, 0.043]; worst_group_sens 0.911 [0.874, 0.930]; worst_group_sens_raw 0.911 [0.874, 0.929]; gap_sens 0.056 [0.038, 0.097]; gap_sens_raw 0.056 [0.038, 0.097]; auroc 0.731 [0.718, 0.744]
+resnet18_scratch|global: sens 0.941 [0.931, 0.949]; fpr 0.579 [0.557, 0.601]; ece_sweep 0.020 [0.015, 0.026]; worst_group_sens 0.892 [0.858, 0.918]; worst_group_sens_raw 0.892 [0.858, 0.918]; gap_sens 0.070 [0.045, 0.110]; gap_sens_raw 0.072 [0.047, 0.112]; auroc 0.808 [0.796, 0.819]
+resnet18_scratch|per_view: sens 0.934 [0.923, 0.943]; fpr 0.564 [0.543, 0.585]; ece_sweep 0.020 [0.015, 0.026]; worst_group_sens 0.878 [0.837, 0.906]; worst_group_sens_raw 0.878 [0.840, 0.905]; gap_sens 0.085 [0.056, 0.128]; gap_sens_raw 0.085 [0.058, 0.126]; auroc 0.808 [0.796, 0.819]
+resnet50_ft|global: sens 0.942 [0.933, 0.950]; fpr 0.573 [0.551, 0.594]; ece_sweep 0.036 [0.030, 0.044]; worst_group_sens 0.918 [0.883, 0.929]; worst_group_sens_raw 0.918 [0.882, 0.929]; gap_sens 0.048 [0.034, 0.085]; gap_sens_raw 0.050 [0.035, 0.089]; auroc 0.816 [0.805, 0.826]
+resnet50_ft|per_view: sens 0.934 [0.924, 0.943]; fpr 0.551 [0.529, 0.571]; ece_sweep 0.036 [0.030, 0.044]; worst_group_sens 0.900 [0.862, 0.915]; worst_group_sens_raw 0.900 [0.863, 0.915]; gap_sens 0.063 [0.045, 0.104]; gap_sens_raw 0.065 [0.047, 0.105]; auroc 0.816 [0.805, 0.826]
+
+== Selection
+[adjusted] feasible ['linear_probe|global', 'linear_probe|per_view', 'resnet18_scratch|global', 'resnet18_scratch|per_view', 'resnet50_ft|global', 'resnet50_ft|per_view']; winner resnet18_scratch|global
+   tau vs main: TOPSIS_bounds 1.00, TOPSIS_vector 0.73, VIKOR 1.00, PROMETHEE_II 1.00, Borda 0.69
+[raw] feasible ['linear_probe|global', 'linear_probe|per_view', 'resnet18_scratch|global', 'resnet18_scratch|per_view', 'resnet50_ft|global', 'resnet50_ft|per_view']; winner resnet18_scratch|global
+   tau vs main: TOPSIS_bounds 1.00, TOPSIS_vector 0.73, VIKOR 1.00, PROMETHEE_II 1.00, Borda 0.69
+best-AUROC pick resnet50_ft|global; RQ1 differs: True; RQ3 changes: False
+
+== SMAA first-rank acceptability (feasibility)
+[adjusted/weights] linear_probe|global 0.00 (1.00), linear_probe|per_view 0.00 (1.00), resnet18_scratch|global 0.42 (1.00), resnet18_scratch|per_view 0.45 (1.00), resnet50_ft|global 0.11 (1.00), resnet50_ft|per_view 0.02 (1.00)
+[adjusted/measurement] linear_probe|global 0.00 (1.00), linear_probe|per_view 0.00 (1.00), resnet18_scratch|global 0.52 (0.98), resnet18_scratch|per_view 0.47 (0.86), resnet50_ft|global 0.01 (0.99), resnet50_ft|per_view 0.00 (0.98)
+[adjusted/both] linear_probe|global 0.00 (1.00), linear_probe|per_view 0.02 (1.00), resnet18_scratch|global 0.41 (0.98), resnet18_scratch|per_view 0.45 (0.86), resnet50_ft|global 0.08 (0.99), resnet50_ft|per_view 0.04 (0.98)
+[raw/weights] linear_probe|global 0.00 (1.00), linear_probe|per_view 0.00 (1.00), resnet18_scratch|global 0.42 (1.00), resnet18_scratch|per_view 0.45 (1.00), resnet50_ft|global 0.11 (1.00), resnet50_ft|per_view 0.02 (1.00)
+[raw/measurement] linear_probe|global 0.00 (1.00), linear_probe|per_view 0.00 (1.00), resnet18_scratch|global 0.52 (0.98), resnet18_scratch|per_view 0.46 (0.87), resnet50_ft|global 0.01 (0.99), resnet50_ft|per_view 0.00 (0.98)
+[raw/both] linear_probe|global 0.00 (1.00), linear_probe|per_view 0.02 (1.00), resnet18_scratch|global 0.39 (0.98), resnet18_scratch|per_view 0.46 (0.87), resnet50_ft|global 0.08 (0.99), resnet50_ft|per_view 0.04 (0.98)
+
+== Sensitivity
+hard_rule: 0.8 -> resnet18_scratch|global; 0.85 -> resnet18_scratch|global; 0.9 -> resnet50_ft|global
+target_sensitivity: 0.85 -> resnet50_ft|per_view; 0.9 -> resnet18_scratch|global; 0.95 -> resnet18_scratch|global
+leave_one_criterion_out: fpr -> resnet18_scratch|global; ece_sweep -> resnet18_scratch|global; worst_group_sens -> resnet18_scratch|per_view; ms_per_image -> resnet18_scratch|global
+
+== Cost
+linear_probe: params 23,510,081, ms/image b32 6.47, b1 10.74, train s 1033.44415974617
+resnet18_scratch: params 11,170,753, ms/image b32 2.07, b1 6.38, train s 19423.93359764417
+resnet50_ft: params 23,510,081, ms/image b32 6.51, b1 10.79, train s 23971.271515051525

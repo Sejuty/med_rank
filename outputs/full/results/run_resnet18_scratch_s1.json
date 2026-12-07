@@ -1,0 +1,339 @@
+{
+ "model": "resnet18_scratch",
+ "seed": 1,
+ "lr": 0.0003,
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.2812995987156746,
+   "val_auroc": 0.8472605643781568,
+   "train_seconds": 883.6705598831177,
+   "images": 68772,
+   "lr": 0.0003,
+   "best": true
+  },
+  {
+   "epoch": 1,
+   "loss": 0.24923734412915502,
+   "val_auroc": 0.860881517638127,
+   "train_seconds": 834.892413854599,
+   "images": 68772,
+   "lr": 0.00029917828430524096,
+   "best": true
+  },
+  {
+   "epoch": 2,
+   "loss": 0.23953195412607015,
+   "val_auroc": 0.8601836398592281,
+   "train_seconds": 799.7799479961395,
+   "images": 68772,
+   "lr": 0.0002967221401100708,
+   "best": false
+  },
+  {
+   "epoch": 3,
+   "loss": 0.23387328859247242,
+   "val_auroc": 0.8750392151349194,
+   "train_seconds": 800.5535261631012,
+   "images": 68772,
+   "lr": 0.00029265847744427303,
+   "best": true
+  },
+  {
+   "epoch": 4,
+   "loss": 0.2305481864704634,
+   "val_auroc": 0.8780208059378742,
+   "train_seconds": 791.190248966217,
+   "images": 68772,
+   "lr": 0.0002870318186463901,
+   "best": true
+  },
+  {
+   "epoch": 5,
+   "loss": 0.22654637459829993,
+   "val_auroc": 0.8821285396311324,
+   "train_seconds": 793.4334146976471,
+   "images": 68772,
+   "lr": 0.0002799038105676658,
+   "best": true
+  },
+  {
+   "epoch": 6,
+   "loss": 0.2249389018458041,
+   "val_auroc": 0.8793647341117365,
+   "train_seconds": 799.2271292209625,
+   "images": 68772,
+   "lr": 0.0002713525491562421,
+   "best": false
+  },
+  {
+   "epoch": 7,
+   "loss": 0.22284587765578262,
+   "val_auroc": 0.8676995754014003,
+   "train_seconds": 792.7806839942932,
+   "images": 68772,
+   "lr": 0.00026147172382160914,
+   "best": false
+  },
+  {
+   "epoch": 8,
+   "loss": 0.21964974348224603,
+   "val_auroc": 0.8803410462405024,
+   "train_seconds": 796.8226051330566,
+   "images": 68772,
+   "lr": 0.00025036959095382875,
+   "best": false
+  },
+  {
+   "epoch": 9,
+   "loss": 0.2171456933728772,
+   "val_auroc": 0.8803308461702596,
+   "train_seconds": 797.5073111057281,
+   "images": 68772,
+   "lr": 0.000238167787843871,
+   "best": false
+  },
+  {
+   "epoch": 10,
+   "loss": 0.21567101077260212,
+   "val_auroc": 0.8848530610962152,
+   "train_seconds": 790.2587878704071,
+   "images": 68772,
+   "lr": 0.00022500000000000002,
+   "best": true
+  },
+  {
+   "epoch": 11,
+   "loss": 0.21314116574523545,
+   "val_auroc": 0.8827930604235622,
+   "train_seconds": 758.5101971626282,
+   "images": 68772,
+   "lr": 0.0002110104964613701,
+   "best": false
+  },
+  {
+   "epoch": 12,
+   "loss": 0.2104145262483762,
+   "val_auroc": 0.8848751842215389,
+   "train_seconds": 758.418450832367,
+   "images": 68772,
+   "lr": 0.00019635254915624216,
+   "best": true
+  },
+  {
+   "epoch": 13,
+   "loss": 0.20798752805619924,
+   "val_auroc": 0.8899099526771876,
+   "train_seconds": 756.3091683387756,
+   "images": 68772,
+   "lr": 0.00018118675362266393,
+   "best": true
+  },
+  {
+   "epoch": 14,
+   "loss": 0.2052146195784668,
+   "val_auroc": 0.8876127314519994,
+   "train_seconds": 755.8828809261322,
+   "images": 68772,
+   "lr": 0.0001656792694901481,
+   "best": false
+  },
+  {
+   "epoch": 15,
+   "loss": 0.20202835031468672,
+   "val_auroc": 0.8830881732666633,
+   "train_seconds": 756.4366331100464,
+   "images": 68772,
+   "lr": 0.0001500000000000001,
+   "best": false
+  },
+  {
+   "epoch": 16,
+   "loss": 0.19958322511559373,
+   "val_auroc": 0.8819225395638671,
+   "train_seconds": 787.1405291557312,
+   "images": 68772,
+   "lr": 0.00013432073050985205,
+   "best": false
+  },
+  {
+   "epoch": 17,
+   "loss": 0.19636802132554143,
+   "val_auroc": 0.8844997802849733,
+   "train_seconds": 788.6233060359955,
+   "images": 68772,
+   "lr": 0.00011881324637733612,
+   "best": false
+  },
+  {
+   "epoch": 18,
+   "loss": 0.19275464698128875,
+   "val_auroc": 0.8786306736512337,
+   "train_seconds": 789.8835208415985,
+   "images": 68772,
+   "lr": 0.00010364745084375793,
+   "best": false
+  }
+ ],
+ "train_seconds_total": 15031.321315288544,
+ "wall_seconds_this_call": 15606.942842006683,
+ "git": "no-git",
+ "quick": false,
+ "config": {
+  "paths": {
+   "raw": "data/raw",
+   "processed": "data/processed",
+   "outputs": "outputs"
+  },
+  "data": {
+   "image_size": 256,
+   "crop": 224,
+   "finding": "Effusion",
+   "label_csv_url": "https://nihcc.app.box.com/index.php?rm=box_download_shared_file&vanity_name=ChestXray-NIHCC&file_id=f_219760887468",
+   "train_val_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/train_val_list.txt",
+   "test_list_url": "https://huggingface.co/datasets/alkzar90/NIH-Chest-X-ray-dataset/resolve/main/data/test_list.txt",
+   "n_images": 112120,
+   "max_valid_age": 100,
+   "age_bins": [
+    0,
+    40,
+    60,
+    80,
+    1000
+   ],
+   "age_labels": [
+    "<40",
+    "40-59",
+    "60-79",
+    ">=80"
+   ],
+   "split_fractions": {
+    "train": 0.8,
+    "val": 0.1,
+    "calib": 0.1
+   },
+   "split_seed": 0,
+   "min_positives_per_group": 50,
+   "quick_fraction": 0.02
+  },
+  "train": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "num_workers": 4,
+   "amp": false,
+   "tune": {
+    "subset": 0.2,
+    "epochs": 3,
+    "seed": 0
+   },
+   "models": {
+    "resnet18_scratch": {
+     "lrs": [
+      0.0003,
+      0.001,
+      0.003
+     ],
+     "batch_size": 64,
+     "max_epochs": 30,
+     "patience": 5,
+     "weight_decay": 0.0001
+    },
+    "resnet50_ft": {
+     "lrs": [
+      3e-05,
+      0.0001,
+      0.0003
+     ],
+     "head_lr_mult": 10,
+     "batch_size": 32,
+     "max_epochs": 15,
+     "patience": 3,
+     "weight_decay": 0.0001
+    }
+   },
+   "linear_probe": {
+    "backbone": "resnet50",
+    "Cs": [
+     0.001,
+     0.01,
+     0.1,
+     1.0,
+     10.0
+    ],
+    "max_iter": 3000,
+    "batch_size": 64
+   }
+  },
+  "analysis": {
+   "target_sensitivity": 0.9,
+   "threshold_rules": [
+    "global",
+    "per_view"
+   ],
+   "bootstrap_B": 1000,
+   "bootstrap_seed": 0,
+   "ece_equal_width_bins": 15
+  },
+  "mcdm": {
+   "criteria": [
+    "fpr",
+    "ece_sweep",
+    "worst_group_sens",
+    "ms_per_image"
+   ],
+   "directions": [
+    "cost",
+    "cost",
+    "benefit",
+    "cost"
+   ],
+   "bounds": {
+    "fpr": [
+     0.0,
+     0.6
+    ],
+    "ece_sweep": [
+     0.0,
+     0.1
+    ],
+    "worst_group_sens": [
+     0.6,
+     1.0
+    ],
+    "ms_per_image": [
+     0.0,
+     null
+    ]
+   },
+   "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "hard_rule": {
+    "worst_group_sens": 0.85
+   },
+   "smaa": {
+    "n": 10000,
+    "seed": 0
+   },
+   "sensitivity": {
+    "hard_rule": [
+     0.8,
+     0.85,
+     0.9
+    ],
+    "target_sensitivity": [
+     0.85,
+     0.9,
+     0.95
+    ]
+   }
+  },
+  "_quick": false
+ }
+}
