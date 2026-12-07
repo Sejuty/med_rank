@@ -79,3 +79,7 @@ Add `--quick` to any step for a smoke test. It uses image part 1 only, about 2% 
 - **Over-80s:** test has only 39 effusion positives aged 80+ (31 F, 8 M). They are merged with ages 60–79 by the min-50-positives rule.
 - **Labels:** text-mined from radiology reports and partly wrong (Oakden-Rayner 2020).
 - **Licence:** NIH asks for a link to its download site and a citation of Wang et al., CVPR 2017. Share code and image IDs, not images.
+
+## Licence
+
+Code and model weights: MIT (see `LICENSE`). The NIH images and labels are not covered by it; follow NIH's terms and cite Wang et al., CVPR 2017.

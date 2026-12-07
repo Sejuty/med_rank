@@ -1,4 +1,5 @@
 ---
+license: mit
 library_name: pytorch
 pipeline_tag: image-classification
 tags:
@@ -66,6 +67,10 @@ with torch.no_grad():
 - AP (lying-down) images carry burned-in "AP / PORTABLE" text, which a model could use as a shortcut.
 - The worst-performing group is women under 40 (sensitivity 0.89–0.92 on test); the over-80s are too few to analyse alone.
 - No clean-label check on expert-labelled images was done.
+
+## Licence
+
+Code and weights: MIT. The NIH ChestX-ray14 images and labels are not covered by this licence; they have their own terms (see the NIH download site).
 
 ## Citation
 
