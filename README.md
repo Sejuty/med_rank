@@ -23,6 +23,8 @@ Each is tried with two threshold rules (one global cut-off, or one per view), gi
 
 See `REPORT.md` for the tables, the sensitivity checks and the limits.
 
+**Model weights:** the 6 final CNN checkpoints (ResNet-18 and ResNet-50, 3 seeds each) are on Hugging Face: https://huggingface.co/author00/med_rank-cxr-effusion. The model card is kept in `docs/MODEL_CARD.md`.
+
 ## Setup (once)
 
 ```zsh

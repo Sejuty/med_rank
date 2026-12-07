@@ -2,6 +2,7 @@
 
 Results of the full run, on NIH ChestX-ray14, for one finding: **pleural effusion** (fluid around the lung).
 Every number comes from `outputs/full/results/numbers.txt`. Figures are in `outputs/full/figures/`.
+Code: https://github.com/Sejuty/med_rank. Model weights: https://huggingface.co/author00/med_rank-cxr-effusion.
 
 ## 1. What we did
 
