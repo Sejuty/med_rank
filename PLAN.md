@@ -110,26 +110,3 @@ The 90% and 85% numbers are placeholders. Test 85-95% as a **sensitivity analysi
 | ResNet-50 too slow on M4 | Fewer epochs or seeds for ResNet-50; train it last. |
 
 ---
-
-## 7. Glossary
-
-- **MCDM (multi-criteria decision making):** methods for choosing between options when you care about several things at once.
-- **TOPSIS:** ranks options by how close each is to the ideal option and how far from the worst. **Fuzzy TOPSIS** does the same with ranges instead of exact numbers.
-- **VIKOR / PROMETHEE II:** two other MCDM methods, used to check whether the methods agree.
-- **SMAA (stochastic multicriteria acceptability analysis):** re-runs the ranking thousands of times with random weights and slightly noisy measurements, to see how often each option wins.
-- **Compensatory:** a score where being great at one thing can make up for being bad at another.
-- **Hard rule / constraint:** a pass/fail test applied before ranking.
-- **Pareto set:** options that no other option beats on every criterion at once.
-- **Rank reversal:** when adding or removing an option flips the order of the others.
-- **AUROC:** how well the model ranks sick patients above healthy ones (0.5 = coin flip, 1 = perfect).
-- **Sensitivity / FNR / FPR:** share of sick people caught / missed / share of healthy people wrongly flagged.
-- **Threshold / operating point:** the cut-off line that turns a score into "sick" or "healthy".
-- **Calibration, ECE, Brier, temperature scaling:** whether confidence is honest / a number for how dishonest it is / another probability score (lower is better) / a one-number fix for overconfidence.
-- **Worst-group sensitivity:** sensitivity in the patient group the model does worst on.
-- **Levelling down:** shrinking a gap by making the better group worse.
-- **PA / AP view:** standing-up X-ray / front-facing, often lying-down portable X-ray (blurrier).
-- **Prevalence:** how common the disease is in a group.
-- **Bootstrap:** re-drawing the test set many times to get error bars.
-- **Linear probe / fine-tuning / from scratch:** frozen pretrained network + simple last layer / adjusting the whole pretrained network / training from random weights.
-- **Seed:** the random starting point of training. Different seeds show how much results wobble.
-- **Strawman:** a deliberately weak opponent.
